@@ -136,6 +136,7 @@ task process {
     Outputs out = read_json("outputs.json")
   }
   runtime {
+    cpu: "~{threads}"
     memory: "~{memory}G"
     modules: "~{modules}"
     timeout: "~{timeout}"
