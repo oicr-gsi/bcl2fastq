@@ -88,6 +88,7 @@ task process {
     String temporaryDirectory = "."
     Int threads = 8
     Int timeout = 40
+    Int disk = 100
   }
   parameter_meta {
     basesMask: "An Illumina bases mask string to use. If absent, the one written by the instrument will be used."
@@ -137,6 +138,7 @@ task process {
   }
   runtime {
     cpu: "~{threads}"
+    disk: "~{disk}G"
     memory: "~{memory}G"
     modules: "~{modules}"
     timeout: "~{timeout}"
