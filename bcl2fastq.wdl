@@ -107,6 +107,7 @@ task process {
     temporaryDirectory: "A directory where bcl2fastq can dump massive amounts of garbage while running."
     threads: "The number of processing threads to use when running BCL2FASTQ"
     timeout: "The maximum number of hours this workflow can run for."
+    disk: "The disk space for the BCL2FASTQ process in GB."
   }
   meta {
     output_meta: {
