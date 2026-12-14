@@ -16,6 +16,7 @@
             "bcl2fastq.process.memory": null,
             "bcl2fastq.process.temporaryDirectory": "$TMP",
             "bcl2fastq.process.threads": null,
+            "bcl2fastq.process.disk": null,
             "bcl2fastq.runDirectory": {
                 "contents": {
                     "configuration": "/.mounts/labs/gsi/testdata/bcl2fastq/runs/basespace/HiSeq/150928_SN346_0594_AHCTWGBCXX",
@@ -248,6 +249,7 @@
             "bcl2fastq.process.memory": null,
             "bcl2fastq.process.temporaryDirectory": null,
             "bcl2fastq.process.threads": null,
+            "bcl2fastq.process.disk": null,
             "bcl2fastq.runDirectory": {
                 "contents": {
                     "configuration": "/.mounts/labs/gsi/testdata/bcl2fastq/runs/basespace/NextSeq/150114_NS500141_0187_AH2GN7AFXX",
@@ -323,6 +325,7 @@
             "bcl2fastq.process.memory": null,
             "bcl2fastq.process.temporaryDirectory": null,
             "bcl2fastq.process.threads": null,
+            "bcl2fastq.process.disk": null,
             "bcl2fastq.runDirectory": {
                 "contents": {
                     "configuration": "/.mounts/labs/gsi/testdata/bcl2fastq/runs/basespace/NextSeq/150114_NS500141_0187_AH2GN7AFXX",
@@ -395,6 +398,7 @@
             "bcl2fastq.process.memory": null,
             "bcl2fastq.process.temporaryDirectory": null,
             "bcl2fastq.process.threads": null,
+            "bcl2fastq.process.disk": null,
             "bcl2fastq.runDirectory": {
                 "contents": {
                     "configuration": "/.mounts/labs/gsi/testdata/bcl2fastq/runs/cellranger-tiny-bcl-1.2.0",
@@ -470,6 +474,7 @@
             "bcl2fastq.process.memory": null,
             "bcl2fastq.process.temporaryDirectory": "$TMP",
             "bcl2fastq.process.threads": null,
+            "bcl2fastq.process.disk": null,
             "bcl2fastq.runDirectory": {
                 "contents": {
                     "configuration": "/.mounts/labs/prod/archive/m146/191210_M00146_0137_000000000-D7KWF",
@@ -545,6 +550,7 @@
             "bcl2fastq.process.memory": null,
             "bcl2fastq.process.temporaryDirectory": "$TMP",
             "bcl2fastq.process.threads": null,
+            "bcl2fastq.process.disk": null,
             "bcl2fastq.runDirectory": {
                 "contents": {
                     "configuration": "/.mounts/labs/prod/archive/m146/191210_M00146_0137_000000000-D7KWF",
